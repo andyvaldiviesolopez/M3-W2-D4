@@ -1,0 +1,48 @@
+@media screen and (max-width: 991px) {
+    #giorno {
+        display: none;
+    }
+}
+
+nav img{
+    margin-right:10px;
+}
+
+.p-data{
+    font-weight: bold;
+    font-size: 1.2em;
+}
+
+#last-minute img{
+    width:100%;
+    height: auto;
+}
+
+footer p:last-child{
+    margin-left:5px;
+}
+
+.testimonial img{
+    width:50px;
+    height:auto;
+    border-radius: 50%;
+    margin: 5px 0 0 5px;
+}
+
+.testimonial h4{
+    margin-left:5px;
+}
+
+#testimonial .card{
+    width: 100%;
+    height:200px;
+}
+
+nav{
+    border-bottom:1px solid rgb(208, 208, 208);
+}
+
+footer{
+    border-top:1px solid rgb(208, 208, 208);
+    padding-top:5px;
+}
